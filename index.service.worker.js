@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796816329|2435699';
+const CACHE_VERSION = '1796817293|2483994';
 /** @type {string} */
 const CACHE_PREFIX = 'Phone Game Lab-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
